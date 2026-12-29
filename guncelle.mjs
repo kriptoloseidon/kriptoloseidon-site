@@ -1,4 +1,4 @@
-// Fiyatları, haber başlıklarını ve son videoları çeker, veri/ klasörüne yazar.
+// Fiyatları, piyasa duyarlılığını, haber başlıklarını ve son videoları çeker, veri/ klasörüne yazar.
 // Bir kaynak cevap vermezse o kaynağın eski verisi korunur, site yine de derlenir.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -22,15 +22,26 @@ export function videoSuz(videolar, { idler, kelimeler }) {
   return videolar.filter(v => !idler.includes(v.id) && !kelimeler.some(k => (v.baslik + ' ' + v.aciklama).toLowerCase().includes(k)))
     .map(({ aciklama, ...v }) => v);
 }
-export function piyasaKur(coinler, tether, zaman = new Date().toISOString()) {
+export function piyasaKur(coinler, genel, tether, zaman = new Date().toISOString()) {
   const kur = tether.try / tether.usd;
-  const liste = coinler.filter(c => Number.isFinite(c.current_price)).map(c => ({ ad: c.name, kod: c.symbol.toUpperCase(), usd: c.current_price, degisim: c.price_change_percentage_24h ?? 0 }));
-  if (!(kur > 0) || liste.length < 6) throw new Error('piyasa verisi eksik');
-  return { zaman, kur, coinler: liste };
+  const liste = coinler.filter(c => Number.isFinite(c.current_price)).map(c => ({
+    id: c.id, ad: c.name, kod: c.symbol.toUpperCase(), usd: c.current_price, deger: c.market_cap,
+    degisim: c.price_change_percentage_24h ?? 0, hafta: c.price_change_percentage_7d_in_currency ?? 0,
+    grafik: (c.sparkline_in_7d?.price ?? []).filter((n, i, d) => Number.isFinite(n) && (i % 6 === 0 || i === d.length - 1)).map(n => +n.toPrecision(5)),
+  }));
+  if (!(kur > 0) || liste.length < 6 || !(genel.total_market_cap?.usd > 0)) throw new Error('piyasa verisi eksik');
+  return { zaman, kur, genel: { deger: genel.total_market_cap.usd, degisim: genel.market_cap_change_percentage_24h_usd ?? 0, hacim: genel.total_volume.usd, btc: genel.market_cap_percentage.btc }, coinler: liste };
+}
+const DUYGU = { 'Extreme Fear': 'Aşırı korku', Fear: 'Korku', Neutral: 'Nötr', Greed: 'Açgözlülük', 'Extreme Greed': 'Aşırı açgözlülük' };
+export function duyguOku(j) {
+  const d = j.data?.[0], deger = Number(d?.value), ad = DUYGU[d?.value_classification];
+  if (!ad || !(deger >= 0 && deger <= 100)) throw new Error('endeks okunamadı');
+  return { deger, ad, zaman: new Date(d.timestamp * 1000).toISOString() };
 }
 
-const getir = async (u, tur = 'text') => {
+const getir = async (u, tur = 'text', hak = 3) => {
   const r = await fetch(u, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'Mozilla/5.0 (site-guncelleyici)' } });
+  if (r.status === 429 && hak > 1) { await new Promise(b => setTimeout(b, 20000)); return getir(u, tur, hak - 1); }
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r[tur]();
 };
@@ -44,10 +55,13 @@ async function calistir() {
   const cg = 'https://api.coingecko.com/api/v3/';
 
   await dene('piyasa', async () => {
-    const c = await getir(cg + 'coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1', 'json');
+    const c = await getir(cg + 'coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&sparkline=true&price_change_percentage=7d', 'json');
+    const g = await getir(cg + 'global', 'json');
     const t = await getir(cg + 'simple/price?ids=tether&vs_currencies=try,usd', 'json');
-    yaz('piyasa.json', piyasaKur(c, t.tether)); return c.length + ' coin';
+    yaz('piyasa.json', piyasaKur(c, g.data, t.tether)); return c.length + ' coin';
   });
+
+  await dene('korku ve açgözlülük', async () => { const d = duyguOku(await getir('https://api.alternative.me/fng/?limit=1', 'json')); yaz('duygu.json', d); return d.deger + ' ' + d.ad; });
 
   const yeni = [], gelen = new Set();
   for (const k of oku('icerik/haber-kaynaklari.json')) await dene(k.ad, async () => { const h = rssOku(await getir(k.rss), k.ad).slice(0, 8); yeni.push(...h); gelen.add(k.ad); return h.length + ' başlık'; });
@@ -57,7 +71,10 @@ async function calistir() {
 
   await dene('YouTube', async () => {
     const v = videoSuz(videoOku(await getir('https://www.youtube.com/feeds/videos.xml?channel_id=' + oku('icerik/site.json').youtubeKanalId)), oku('icerik/gizli-videolar.json'));
-    yaz('videolar.json', v); return v.length + ' video';
+    // Dikey kapağı (oar2) olan video Shorts'tur
+    const var_ = async (id, k) => (await fetch(`https://i.ytimg.com/vi/${id}/${k}.jpg`, { method: 'HEAD', signal: AbortSignal.timeout(20000) })).ok;
+    await Promise.all(v.map(async x => { x.kisa = await var_(x.id, 'oar2'); x.kapak = x.kisa ? 'oar2' : await var_(x.id, 'hq720') ? 'hq720' : 'hqdefault'; }));
+    yaz('videolar.json', v); return `${v.length} video, ${v.filter(x => x.kisa).length} Shorts`;
   });
 }
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) await calistir();

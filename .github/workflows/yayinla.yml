@@ -23,6 +23,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # Bir kaynak cevap vermezse son çekilen veri kullanılsın
+      - uses: actions/cache@v4
+        with:
+          path: veri
+          key: veri-${{ github.run_id }}
+          restore-keys: veri-
       - run: node guncelle.mjs
       - run: node derle.mjs
       - uses: actions/configure-pages@v5

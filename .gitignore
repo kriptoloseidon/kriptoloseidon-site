@@ -1,4 +1,6 @@
 site/
-onizleme/
 node_modules/
 kapali-borsalar.json
+veri/videolar.json
+veri/basliklar.json
+veri/duygu.json
