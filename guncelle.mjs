@@ -14,7 +14,7 @@ export function rssOku(xml, site, simdi = Date.now()) {
     .map(({ zaman, ...h }) => ({ ...h, tarih: new Date(zaman).toISOString() }));
 }
 export function videoOku(xml) {
-  return [...xml.matchAll(/<entry>[\s\S]*?<\/entry>/g)].map(([x]) => ({ id: al(x, 'yt:videoId'), baslik: al(x, 'title'), tarih: al(x, 'published').slice(0, 10), aciklama: al(x, 'media:description') }))
+  return [...xml.matchAll(/<entry>[\s\S]*?<\/entry>/g)].map(([x]) => ({ id: al(x, 'yt:videoId'), baslik: al(x, 'title').replace(/\s*#[^\s#]+/g, '').trim(), tarih: al(x, 'published').slice(0, 10), aciklama: al(x, 'media:description') }))
     .filter(v => /^[\w-]{11}$/.test(v.id) && v.baslik && /^\d{4}-\d\d-\d\d$/.test(v.tarih));
 }
 // Yurt dışı borsa tanıtımı içeren videolar siteye otomatik düşmesin

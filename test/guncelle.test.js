@@ -10,7 +10,7 @@ test('rss: CDATA ve kodlu karakterler çözülür, eski ve güvensiz kayıtlar e
   assert.deepEqual(rssOku(x, 'A', simdi), [{ baslik: 'Bitcoin’de düşüş & ETF', url: 'https://a.com/1', site: 'A', tarih: '2026-12-29T06:00:00.000Z' }]);
 });
 test('youtube akışı okunur', () => {
-  assert.deepEqual(videoOku('<feed><entry><yt:videoId>rzyMZEW03z0</yt:videoId><title>A &amp; B</title><published>2026-12-28T17:23:36+00:00</published><media:group><media:description>x</media:description></media:group></entry></feed>'), [{ id: 'rzyMZEW03z0', baslik: 'A & B', tarih: '2026-12-28', aciklama: 'x' }]);
+  assert.deepEqual(videoOku('<feed><entry><yt:videoId>rzyMZEW03z0</yt:videoId><title>A &amp; B #kripto #shorts</title><published>2026-12-28T17:23:36+00:00</published><media:group><media:description>x</media:description></media:group></entry></feed>'), [{ id: 'rzyMZEW03z0', baslik: 'A & B', tarih: '2026-12-28', aciklama: 'x' }]);
 });
 test('yurt dışı borsa tanıtımı içeren video elenir', () => {
   const v = (id, baslik, aciklama = '') => ({ id, baslik, aciklama, tarih: '2026-12-28' });
