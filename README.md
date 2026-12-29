@@ -13,7 +13,7 @@ Adres: https://kriptoloseidon.github.io/kriptoloseidon-site/
 | `icerik/videolar.json` | Elle eklenen videolar |
 | `icerik/site.json` | Site adresi, sosyal hesaplar, kanal rakamları |
 | `icerik/haber-kaynaklari.json` | Otomatik başlık alınan siteler |
-| `icerik/gizli-videolar.json` | Sitede görünmesini istemediğin videolar |
+| `icerik/gizli-videolar.json` | Siteye alınmayacak videolar: video kimliği veya başlık/açıklamada geçen kelime |
 
 `main` dalına yapılan her değişiklik siteyi yeniden yayınlar. Site ayrıca 3 saatte bir fiyatları, haber başlıklarını ve yeni videoları çeker.
 

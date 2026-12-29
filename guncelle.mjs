@@ -14,8 +14,13 @@ export function rssOku(xml, site, simdi = Date.now()) {
     .map(({ zaman, ...h }) => ({ ...h, tarih: new Date(zaman).toISOString() }));
 }
 export function videoOku(xml) {
-  return [...xml.matchAll(/<entry>[\s\S]*?<\/entry>/g)].map(([x]) => ({ id: al(x, 'yt:videoId'), baslik: al(x, 'title'), tarih: al(x, 'published').slice(0, 10) }))
+  return [...xml.matchAll(/<entry>[\s\S]*?<\/entry>/g)].map(([x]) => ({ id: al(x, 'yt:videoId'), baslik: al(x, 'title'), tarih: al(x, 'published').slice(0, 10), aciklama: al(x, 'media:description') }))
     .filter(v => /^[\w-]{11}$/.test(v.id) && v.baslik && /^\d{4}-\d\d-\d\d$/.test(v.tarih));
+}
+// Yurt dışı borsa tanıtımı içeren videolar siteye otomatik düşmesin
+export function videoSuz(videolar, { idler, kelimeler }) {
+  return videolar.filter(v => !idler.includes(v.id) && !kelimeler.some(k => (v.baslik + ' ' + v.aciklama).toLowerCase().includes(k)))
+    .map(({ aciklama, ...v }) => v);
 }
 export function piyasaKur(coinler, tether, zaman = new Date().toISOString()) {
   const kur = tether.try / tether.usd;
@@ -51,8 +56,7 @@ async function calistir() {
     .filter(h => !gorulen.has(h.url) && gorulen.add(h.url)).sort((a, b) => b.tarih.localeCompare(a.tarih)));
 
   await dene('YouTube', async () => {
-    const gizli = new Set(oku('icerik/gizli-videolar.json'));
-    const v = videoOku(await getir('https://www.youtube.com/feeds/videos.xml?channel_id=' + oku('icerik/site.json').youtubeKanalId)).filter(x => !gizli.has(x.id));
+    const v = videoSuz(videoOku(await getir('https://www.youtube.com/feeds/videos.xml?channel_id=' + oku('icerik/site.json').youtubeKanalId)), oku('icerik/gizli-videolar.json'));
     yaz('videolar.json', v); return v.length + ' video';
   });
 }
