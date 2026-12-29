@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "bybit-tr",
+    "ad": "Bybit TR",
+    "yayinda": true,
+    "ozet": "TRY ile alım satım ve hazır işlem botları. Kanalda en çok anlattığım borsa.",
+    "maddeler": [
+      "TRY ile doğrudan kripto alıp satabiliyorsun",
+      "Spot Grid ve DCA botları uygulamanın içinde",
+      "Kampanyalar için kimlik doğrulama gerekiyor"
+    ],
+    "link": "https://www.bybit.tr/tr-TUR/promo/campaign/BybitTRZamani/?utm_trbd=89619",
+    "videolar": [
+      "fUrLu7JvKOU",
+      "EwRAp7PpugE"
+    ]
+  },
+  {
+    "slug": "okx-tr",
+    "ad": "OKX TR",
+    "yayinda": true,
+    "ozet": "Transfer rehberini ve CeDeFi bölümünü videolarda adım adım gösterdim.",
+    "maddeler": [
+      "Yeni hesapta kimlik doğrulama ve görüntülü görüşme var",
+      "Transferden önce hesaba en az 1 TL yatırman isteniyor",
+      "CeDeFi bölümünden yeni projelere bakabiliyorsun"
+    ],
+    "link": "https://tr.okx.com/ul/WfGy92?channelId=DBVAQNHS",
+    "videolar": [
+      "IRJNe2vO-H4",
+      "24tnrGN2ujo"
+    ]
+  }
+]

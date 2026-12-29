@@ -1,0 +1,1 @@
+{ "name": "kriptoloseidon-site", "private": true, "type": "module", "scripts": { "guncelle": "node guncelle.mjs", "derle": "node derle.mjs", "test": "node --test" } }

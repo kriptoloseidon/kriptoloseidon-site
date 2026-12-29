@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "grass-2-asama",
+    "ad": "Grass 2. aşama",
+    "ozet": "Bant genişliğini paylaşanlara USDC ödemesi. Hak edenler 22 Ocak'a kadar talep edebiliyor.",
+    "odul": "USDC",
+    "bitis": "2027-01-22T20:59:00Z",
+    "bitisNotu": "Proje saat belirtmiyor. Son güne bırakma.",
+    "kimler": "1–19. dönemlerde (14 Ekim 2024 – 8 Haziran 2026) Grass çalıştırmış olanlar",
+    "adimlar": [
+      "Tarayıcının adres çubuğuna app.grass.io yaz ve kendi hesabınla gir.",
+      "Panelde 2. aşama bölümünü aç, hak ettiğin tutarı kontrol et.",
+      "Tutar görünüyorsa talebi panelin içinden tamamla.",
+      "Ödül USDC olarak gelir. 22 Ocak'tan sonra talep edilmeyen tutar projede kalır."
+    ],
+    "dikkat": "Talep yalnızca resmi panelden yapılıyor. Başka bir siteye yönlendiren mesajlara itibar etme.",
+    "resmi": {
+      "ad": "app.grass.io",
+      "url": "https://app.grass.io"
+    },
+    "kaynak": {
+      "ad": "Cryptoticker",
+      "url": "https://cryptoticker.io/en/crypto-airdrops-week-52-2026-standx-extended-deadlines/"
+    },
+    "guncelleme": "2026-12-29",
+    "referans": false
+  },
+  {
+    "slug": "variational-var",
+    "ad": "Variational (VAR)",
+    "ozet": "Omni kullanıcıları için VAR token kaydı açık. İlk dağıtım için son tarih 7 Ocak.",
+    "odul": "VAR token",
+    "bitis": "2027-01-07T00:00:00Z",
+    "bitisNotu": "İlk dağıtım kaydı 7 Ocak 00:00 UTC'de (Türkiye saatiyle 03.00) kapanıyor. Kaçıranlar için kayıt 27 Şubat 2027'ye kadar sürüyor, dağıtım daha geç yapılıyor.",
+    "kimler": "Variational'ın Omni uygulamasında daha önce işlem yapıp puan toplamış cüzdanlar",
+    "adimlar": [
+      "omni.variational.io adresini elle yaz ve daha önce kullandığın cüzdanı bağla.",
+      "Airdrop şartlarını oku, aynı cüzdanla imzala.",
+      "Kaydın tamamlandığını uygulamada kontrol et.",
+      "Token çıkışı 20 Ocak 2027 olarak duyuruldu. Zamanında kaydolan cüzdanlara o gün dağıtım bekleniyor."
+    ],
+    "dikkat": "Bu, geçmişte kullananlara yönelik bir kayıt. Sırf airdrop için yeni ve kaldıraçlı işlem açmanı önermiyorum.",
+    "resmi": {
+      "ad": "omni.variational.io",
+      "url": "https://omni.variational.io"
+    },
+    "kaynak": {
+      "ad": "crypto.news",
+      "url": "https://crypto.news/variational-var-token-airdrop-registration-deadline/"
+    },
+    "guncelleme": "2026-12-29",
+    "referans": false,
+    "gecKayit": "2027-02-27T00:00:00Z"
+  },
+  {
+    "slug": "extended-xten",
+    "ad": "Extended (XTEN)",
+    "ozet": "XTEN hakkı olanların şartları 1 Ocak 02.59'a kadar onaylaması gerekiyor.",
+    "odul": "XTEN token",
+    "bitis": "2026-12-31T23:59:00Z",
+    "bitisNotu": "Türkiye saatiyle 02.59, UTC ile 31 Aralık 23:59.",
+    "kimler": "Extended'da XTEN hakkı kazanmış mevcut kullanıcılar",
+    "adimlar": [
+      "Extended'a daha önce kullandığın uygulama üzerinden gir.",
+      "XTEN dağıtım şartlarını oku ve onayla.",
+      "Onayın kaydedildiğini uygulamada kontrol et."
+    ],
+    "dikkat": "Resmi adresi projenin doğrulanmış X hesabından al. Arama sonuçlarındaki reklamlara tıklama.",
+    "resmi": null,
+    "kaynak": {
+      "ad": "Cryptoticker",
+      "url": "https://cryptoticker.io/en/crypto-airdrops-week-53-2026-standx-extended-variational/"
+    },
+    "guncelleme": "2026-12-29",
+    "referans": false
+  },
+  {
+    "slug": "standx-dusd",
+    "ad": "StandX (DUSD)",
+    "ozet": "DUSD talebi 31 Aralık sabahı kapanıyor. Talep edilmeyen DUSD geri alınamıyor.",
+    "odul": "DUSD",
+    "bitis": "2026-12-31T08:00:00Z",
+    "bitisNotu": "Türkiye saatiyle 11.00, UTC ile 08:00.",
+    "kimler": "StandX'te talep hakkı bulunan mevcut kullanıcılar",
+    "adimlar": [
+      "StandX'e daha önce kullandığın uygulama üzerinden gir.",
+      "DUSD talebini 31 Aralık saat 11.00'den önce tamamla.",
+      "Platformda bakiyen varsa 31 Ocak 2027'deki son çekim tarihini de not et."
+    ],
+    "dikkat": "31 Ocak yalnızca çekim için. DUSD talebinin süresini uzatmıyor.",
+    "resmi": null,
+    "kaynak": {
+      "ad": "Cryptoticker",
+      "url": "https://cryptoticker.io/en/crypto-airdrops-week-52-2026-standx-extended-deadlines/"
+    },
+    "guncelleme": "2026-12-29",
+    "referans": false
+  }
+]

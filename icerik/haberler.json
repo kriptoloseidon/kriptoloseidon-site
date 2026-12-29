@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "bitcoin-50-bin-dolarin-altinda",
+    "baslik": "Bitcoin yılın son haftasında 50 bin doların altına indi",
+    "tarih": "2026-12-29",
+    "konu": "Bitcoin",
+    "ozet": "Bitcoin 24 saatte yüzde 2,3 değer kaybederek 48.746 dolara geriledi.",
+    "metin": [
+      "Bitcoin 29 Aralık'ta 48.746 dolara kadar geriledi. Son 24 saatteki kayıp yüzde 2,3 oldu. Fiyat bir gün önce 50 bin doların üzerine çıkmıştı.",
+      "Düşüş, ABD borsalarının yılın son işlem haftasına ekside başladığı güne denk geldi. Yıl sonunda işlem hacmi düşük olduğu için fiyat hareketleri her iki yöne de sert olabiliyor.",
+      "Bu hafta kaldıraçlı işlem yapanların ekstra dikkatli olmasında fayda var. Güncel fiyat için piyasa sayfasına bakabilirsin."
+    ],
+    "kaynaklar": [{ "ad": "Haber Aktüel", "url": "https://haberaktuel.com/kripto-paralarda-dusus-bitcoin-ve-ethereum-geriledi-3553369" }]
+  },
+  {
+    "slug": "bitcoin-etf-uc-gunde-449-milyon-dolar",
+    "baslik": "Spot Bitcoin ETF'lerine üç günde 449 milyon dolar girdi",
+    "tarih": "2026-12-29",
+    "konu": "ETF",
+    "ozet": "28 Aralık'ta 147,8 milyon dolar giriş oldu. Aralık ortasındaki çıkışı kapatmaya yetmiyor.",
+    "metin": [
+      "ABD'deki spot Bitcoin ETF'leri 28 Aralık'ta 147,8 milyon dolar net giriş gördü. Böylece üst üste üç günde giren para 449 milyon dolara ulaştı.",
+      "Günün lideri 78,1 milyon dolarla BlackRock'ın IBIT fonu oldu. Onu 67,6 milyon dolarla Fidelity'nin FBTC fonu izledi.",
+      "Tablonun diğer yüzü şu: 9–23 Aralık arasındaki dokuz seansta fonlardan net 1,43 milyar dolar çıkmıştı. Yani son girişler bu kaybın üçte birini bile karşılamıyor."
+    ],
+    "kaynaklar": [
+      { "ad": "Paratic", "url": "https://paratic.com/bitcoin-etflerine-uc-gunde-449-milyon-dolarlik-para-girisi/" },
+      { "ad": "Koin Bülteni", "url": "https://koinbulteni.com/bitcoin-etflerine-uc-seansta-449-milyon-dolar-girdi-onceki-cikislari-karsilamaya-yetti-mi-296536.html" }
+    ]
+  },
+  {
+    "slug": "solana-islem-sayisi-2026",
+    "baslik": "Solana'da işlem sayısı bir yılda yüzde 43 arttı",
+    "tarih": "2026-12-24",
+    "konu": "Solana",
+    "ozet": "22 Aralık'a kadar 32,08 milyar başarılı işlem gerçekleşti. Fiyat aynı yolu izlemedi.",
+    "metin": [
+      "Solana ağında 2026'nın 22 Aralık'a kadarki bölümünde 32,08 milyar başarılı işlem yapıldı. Oylama işlemleri bu rakama dahil değil. Artış yıllık yüzde 43.",
+      "Ağ büyürken fiyat geriledi. SOL, 15 Aralık itibarıyla yılbaşına göre yüzde 56 aşağıdaydı.",
+      "Bu iki veri yan yana şunu hatırlatıyor: ağ kullanımının artması, token fiyatının da artacağı anlamına gelmiyor."
+    ],
+    "kaynaklar": [
+      { "ad": "The Cryptonomist", "url": "https://en.cryptonomist.ch/2026/12/24/solana-transaction-growth/" },
+      { "ad": "Bitcoin.com News", "url": "https://news.bitcoin.com/featured/solana-2026-alpenglow-wall-street-adoption-brutal-year-sol/" }
+    ]
+  },
+  {
+    "slug": "aym-kripto-yasasi-karari",
+    "baslik": "AYM kripto yasasının bazı maddelerini iptal etti",
+    "tarih": "2026-12-23",
+    "konu": "Türkiye",
+    "ozet": "İptal 17 Eylül 2027'de yürürlüğe girecek. Borsaların SPK'dan izin alma şartı sürüyor.",
+    "metin": [
+      "Anayasa Mahkemesi, kripto varlık yasasıyla SPK'ya tanınan bazı yetkileri iptal etti. Karar 17 Aralık 2026 tarihli Resmî Gazete'de yayımlandı.",
+      "İptal hemen geçerli değil. Yürürlük tarihi 17 Eylül 2027. Bu süre, konunun yeniden düzenlenmesi için bırakıldı.",
+      "Kullanıcı açısından önemli nokta: borsaların kuruluş ve faaliyet için SPK'dan izin alma zorunluluğu devam ediyor."
+    ],
+    "kaynaklar": [{ "ad": "FinTech İstanbul", "url": "https://fintechistanbul.org/2026/12/23/aymden-kripto-varlik-yasasina-iptaller-spknin-kurulus-ve-sermaye-sartlari-erisim-engeli-ve-sozlesme-yetkileri-yeniden-duzenlenecek/" }]
+  }
+]

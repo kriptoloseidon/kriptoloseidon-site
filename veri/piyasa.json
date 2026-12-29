@@ -1,0 +1,306 @@
+{
+ "zaman": "2026-12-29T21:33:01.443Z",
+ "kur": 51.676121609004696,
+ "coinler": [
+  {
+   "ad": "Bitcoin",
+   "kod": "BTC",
+   "usd": 47971,
+   "degisim": -1.58662
+  },
+  {
+   "ad": "Ethereum",
+   "kod": "ETH",
+   "usd": 1536.01,
+   "degisim": -1.58591
+  },
+  {
+   "ad": "Tether",
+   "kod": "USDT",
+   "usd": 0.999283,
+   "degisim": 0.00249
+  },
+  {
+   "ad": "USDC",
+   "kod": "USDC",
+   "usd": 0.999722,
+   "degisim": -0.00082
+  },
+  {
+   "ad": "BNB",
+   "kod": "BNB",
+   "usd": 457.28,
+   "degisim": -0.73754
+  },
+  {
+   "ad": "XRP",
+   "kod": "XRP",
+   "usd": 0.746469,
+   "degisim": -2.60561
+  },
+  {
+   "ad": "Solana",
+   "kod": "SOL",
+   "usd": 59.06,
+   "degisim": -0.64202
+  },
+  {
+   "ad": "Figure Heloc",
+   "kod": "FIGR_HELOC",
+   "usd": 1.043,
+   "degisim": 3.19124
+  },
+  {
+   "ad": "TRON",
+   "kod": "TRX",
+   "usd": 0.286403,
+   "degisim": 0.72972
+  },
+  {
+   "ad": "Hyperliquid",
+   "kod": "HYPE",
+   "usd": 64.47,
+   "degisim": -5.51461
+  },
+  {
+   "ad": "Zcash",
+   "kod": "ZEC",
+   "usd": 860,
+   "degisim": 6.5957
+  },
+  {
+   "ad": "LEO Token",
+   "kod": "LEO",
+   "usd": 8.97,
+   "degisim": -0.25067
+  },
+  {
+   "ad": "USDS",
+   "kod": "USDS",
+   "usd": 1,
+   "degisim": 0.00384
+  },
+  {
+   "ad": "Monero",
+   "kod": "XMR",
+   "usd": 394.27,
+   "degisim": 0.05228
+  },
+  {
+   "ad": "Dogecoin",
+   "kod": "DOGE",
+   "usd": 0.04613917,
+   "degisim": -1.85481
+  },
+  {
+   "ad": "WhiteBIT Coin",
+   "kod": "WBT",
+   "usd": 48.98,
+   "degisim": -1.49174
+  },
+  {
+   "ad": "Chainlink",
+   "kod": "LINK",
+   "usd": 7.39,
+   "degisim": -1.03724
+  },
+  {
+   "ad": "Ethena USDe",
+   "kod": "USDE",
+   "usd": 0.99943,
+   "degisim": -0.00977
+  },
+  {
+   "ad": "Cardano",
+   "kod": "ADA",
+   "usd": 0.122461,
+   "degisim": -0.12011
+  },
+  {
+   "ad": "Dai",
+   "kod": "DAI",
+   "usd": 0.999988,
+   "degisim": 0.00169
+  },
+  {
+   "ad": "Stellar",
+   "kod": "XLM",
+   "usd": 0.109312,
+   "degisim": -0.95139
+  },
+  {
+   "ad": "Bitcoin Cash",
+   "kod": "BCH",
+   "usd": 178.94,
+   "degisim": -1.43967
+  },
+  {
+   "ad": "Canton",
+   "kod": "CC",
+   "usd": 0.088104,
+   "degisim": 2.95612
+  },
+  {
+   "ad": "Ripple USD",
+   "kod": "RLUSD",
+   "usd": 0.999704,
+   "degisim": -0.02094
+  },
+  {
+   "ad": "Litecoin",
+   "kod": "LTC",
+   "usd": 39.66,
+   "degisim": 0.0396
+  },
+  {
+   "ad": "NEAR Protocol",
+   "kod": "NEAR",
+   "usd": 2.25,
+   "degisim": 3.95429
+  },
+  {
+   "ad": "Tether Gold",
+   "kod": "XAUT",
+   "usd": 3533.09,
+   "degisim": -1.30923
+  },
+  {
+   "ad": "Uniswap",
+   "kod": "UNI",
+   "usd": 4.52,
+   "degisim": 0.68195
+  },
+  {
+   "ad": "Global Dollar",
+   "kod": "USDG",
+   "usd": 1,
+   "degisim": -0.00167
+  },
+  {
+   "ad": "Circle USYC",
+   "kod": "USYC",
+   "usd": 1.15,
+   "degisim": 0.01036
+  },
+  {
+   "ad": "PayPal USD",
+   "kod": "PYUSD",
+   "usd": 1,
+   "degisim": 0.00727
+  },
+  {
+   "ad": "Avalanche",
+   "kod": "AVAX",
+   "usd": 5.51,
+   "degisim": -1.3501
+  },
+  {
+   "ad": "Spiko Amundi Overnight Swap Fund (EUR)",
+   "kod": "EURSAFO",
+   "usd": 1.085,
+   "degisim": -0.3932
+  },
+  {
+   "ad": "Ondo US Dollar Yield",
+   "kod": "USDY",
+   "usd": 1.15,
+   "degisim": -0.00072
+  },
+  {
+   "ad": "Sui",
+   "kod": "SUI",
+   "usd": 0.545928,
+   "degisim": -0.14798
+  },
+  {
+   "ad": "Bittensor",
+   "kod": "TAO",
+   "usd": 175.5,
+   "degisim": -0.75707
+  },
+  {
+   "ad": "Gram (prev. Toncoin)",
+   "kod": "GRAM",
+   "usd": 0.681268,
+   "degisim": -3.04675
+  },
+  {
+   "ad": "Hedera",
+   "kod": "HBAR",
+   "usd": 0.04480075,
+   "degisim": -0.30488
+  },
+  {
+   "ad": "USD1",
+   "kod": "USD1",
+   "usd": 0.999092,
+   "degisim": -0.04273
+  },
+  {
+   "ad": "United Stables",
+   "kod": "U",
+   "usd": 0.999638,
+   "degisim": -0.01182
+  },
+  {
+   "ad": "OKB",
+   "kod": "OKB",
+   "usd": 86.39,
+   "degisim": -0.1618
+  },
+  {
+   "ad": "Venice Token",
+   "kod": "VVV",
+   "usd": 36.38,
+   "degisim": -1.24908
+  },
+  {
+   "ad": "Shiba Inu",
+   "kod": "SHIB",
+   "usd": 0.00000305,
+   "degisim": -0.21565
+  },
+  {
+   "ad": "Quant",
+   "kod": "QNT",
+   "usd": 113.49,
+   "degisim": -1.54652
+  },
+  {
+   "ad": "Cronos",
+   "kod": "CRO",
+   "usd": 0.03102567,
+   "degisim": -1.11729
+  },
+  {
+   "ad": "Falcon USD",
+   "kod": "USDF",
+   "usd": 0.99553,
+   "degisim": 0.00094
+  },
+  {
+   "ad": "Ethena",
+   "kod": "ENA",
+   "usd": 0.117064,
+   "degisim": -4.41104
+  },
+  {
+   "ad": "Pepe",
+   "kod": "PEPE",
+   "usd": 0.00000373,
+   "degisim": 0.22939
+  },
+  {
+   "ad": "Open USD",
+   "kod": "OUSD",
+   "usd": 0.999444,
+   "degisim": -0.00321
+  },
+  {
+   "ad": "PAX Gold",
+   "kod": "PAXG",
+   "usd": 3524.25,
+   "degisim": -1.35919
+  }
+ ]
+}
